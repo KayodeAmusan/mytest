@@ -1,0 +1,25 @@
+{
+  "data": [
+    {
+      "id": "question_fixture_01",
+      "subject": "mathematics",
+      "examType": "jamb",
+      "year": 2020,
+      "questionNumber": 1,
+      "text": "What is 2 + 2?",
+      "options": {"a": "3", "b": "4", "c": "5", "d": "6"},
+      "correctAnswer": "b",
+      "metadata": {
+        "topic": "arithmetic",
+        "subtopic": "addition",
+        "difficultyScore": 1,
+        "estimatedTime": 30
+      }
+    }
+  ],
+  "meta": {
+    "creditsUsed": 0,
+    "creditsRemaining": 14995,
+    "requestId": "req_fixture_02"
+  }
+}

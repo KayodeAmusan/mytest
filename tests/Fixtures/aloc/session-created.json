@@ -1,0 +1,14 @@
+{
+  "data": {
+    "sessionId": "sess_fixture_01",
+    "totalQuestions": 10,
+    "preset": "micro_test_10",
+    "seed": "opaque-fixture-seed",
+    "expiresAt": "2030-01-01T12:00:00+01:00"
+  },
+  "meta": {
+    "creditsUsed": 5,
+    "creditsRemaining": 14995,
+    "requestId": "req_fixture_01"
+  }
+}

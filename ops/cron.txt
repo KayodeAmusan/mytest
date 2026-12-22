@@ -1,0 +1,6 @@
+# Laravel scheduler (install with `crontab -e` for the deployment user)
+* * * * * cd /var/www/mytest.auracle.ng/current && /usr/bin/php artisan schedule:run >> /dev/null 2>&1
+
+# If Redis/Supervisor are unavailable during the small pilot only, replace the
+# long-running worker with this database-queue fallback:
+# * * * * * cd /var/www/mytest.auracle.ng/current && /usr/bin/php artisan queue:work database --stop-when-empty --tries=3 --timeout=120 >> /dev/null 2>&1

@@ -1,0 +1,10 @@
+@extends('layouts.app')
+@section('title', 'Content standards')
+@section('content')
+<article class="card legal-copy"><span class="eyebrow">Transparency</span><h1>MyTest content and correction standards</h1><p class="lede">How Auracle Technologies presents third-party assessment content, learning guidance and corrections.</p>
+<h2>Assessment content</h2><p>MyTest obtains assessment questions and available metadata through the configured assessment provider. Provider provenance and review status are retained when supplied. MyTest does not claim to be JAMB, WAEC or NECO and does not replace their official registration, syllabus, timetable, result or candidate services.</p>
+<h2>Official examination information</h2><p>Students and schools should verify examination rules and current notices directly with <a href="https://jamb.gov.ng/" rel="external">JAMB</a>, <a href="https://www.waeconline.org.ng/" rel="external">WAEC Nigeria</a> and <a href="https://neco.gov.ng/" rel="external">NECO</a>.</p>
+<h2>Learning recommendations</h2><p>Study guidance is generated from recorded practice evidence such as accuracy, attempts, pace, topic, subtopic, difficulty and available curriculum alignment. It is guidance—not a prediction of an examination result. Where there are too few attempts, MyTest labels the evidence as early rather than presenting it as a firm weakness.</p>
+<h2>Corrections</h2><p>A learner, parent or school user who identifies a questionable answer, classification or explanation should report the question identifier and concern through their school’s administrator or established Auracle support channel. The item can then be reviewed, isolated where necessary and escalated to the assessment provider. Material corrections should be documented with the review date and source.</p>
+<h2>Last review</h2><p>This standard was last reviewed on {{ now()->format('d F Y') }} and should be reviewed whenever the assessment provider, recommendation logic or examination coverage changes.</p></article>
+@endsection
