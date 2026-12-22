@@ -14,6 +14,16 @@ class ExampleTest extends TestCase
     {
         $response = $this->get('/');
 
-        $response->assertStatus(200);
+        $response
+            ->assertStatus(200)
+            ->assertSee('rel="icon"', false)
+            ->assertSee('/favicon.svg', false)
+            ->assertSee('/site.webmanifest', false);
+
+        $favicon = public_path('favicon.svg');
+
+        $this->assertFileExists($favicon);
+        $this->assertGreaterThan(0, filesize($favicon));
+        $this->assertStringContainsString('<svg', file_get_contents($favicon));
     }
 }

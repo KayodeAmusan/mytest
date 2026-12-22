@@ -4,6 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>MyTest by Auracle — WAEC, JAMB & NECO Past Question Practice</title>
+    @include('partials.favicon')
     <meta name="description" content="Practise WAEC, JAMB and NECO past questions, track topic performance and receive focused study guidance with MyTest by Auracle Technologies.">
     <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
     <link rel="canonical" href="{{ rtrim(config('app.url'), '/') }}/">

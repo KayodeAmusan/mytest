@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="MyTest by Auracle">
+  <defs>
+    <linearGradient id="auracle" x1="10" y1="8" x2="54" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#32D6A0"/>
+      <stop offset="1" stop-color="#0CA976"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="17" fill="#071A16"/>
+  <path d="M32 12 51 50h-9.7l-3.8-8.5h-11L22.7 50H13l19-38Zm0 12.8-3.4 8.8h6.8L32 24.8Z" fill="url(#auracle)"/>
+  <circle cx="47.5" cy="17" r="4.5" fill="#4A73F3"/>
+</svg>

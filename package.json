@@ -3,6 +3,7 @@
     "type": "module",
     "scripts": {
         "build": "vite build",
+        "build:favicon": "node scripts/build-favicon.mjs",
         "dev": "vite",
         "test:e2e": "playwright test",
         "test:e2e:headed": "playwright test --headed"

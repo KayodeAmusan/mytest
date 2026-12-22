@@ -1,0 +1,29 @@
+{
+  "name": "MyTest by Auracle",
+  "short_name": "MyTest",
+  "description": "Past-question practice and learning analytics for Nigerian students, parents and schools.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#071a16",
+  "theme_color": "#071a16",
+  "icons": [
+    {
+      "src": "/favicon-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

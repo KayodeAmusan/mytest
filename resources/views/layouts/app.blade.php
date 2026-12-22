@@ -11,6 +11,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <meta name="description" content="Auracle Tutorials assessment and learning analytics portal">
+    @include('partials.favicon')
     <title>@yield('title', 'Learning dashboard') · {{ config('app.name', 'Auracle Tutorials') }}</title>
     <style>:root{--brand-primary:{{ $primary }};--brand-secondary:{{ $secondary }}}</style>
     @vite(['resources/css/app.css', 'resources/js/app.js'])
