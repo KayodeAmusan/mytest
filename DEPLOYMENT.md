@@ -19,7 +19,7 @@ The API key disclosed during planning must never be deployed. Revoke it in the A
 
 1. Provision an empty database and least-privilege database user.
 2. Copy `.env.example` to `.env` in the release directory and set production values through the host secret manager.
-3. Set `APP_ENV=production`, `APP_DEBUG=false`, `APP_URL=https://mytest.auracle.ng`, `SESSION_SECURE_COOKIE=true`, and a restrictive session domain.
+3. Set `APP_ENV=production`, `APP_DEBUG=false`, `APP_URL=https://mytest.auracle.ng`, `SESSION_SECURE_COOKIE=true`, `SESSION_ENCRYPT=true`, and a restrictive session domain.
 4. Start with `PAST_QUESTIONS_PROVIDER_ENABLED=false`, `PAST_QUESTIONS_PUBLIC_REGISTRATION=false` and every tenant feature flag disabled.
 5. Install production dependencies and build assets:
 
